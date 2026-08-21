@@ -1,12 +1,8 @@
-V22 — Cătălin Premium Family Album
+V28 — Cătălin Premium Family Album
 
-Optimizat pentru mobil:
-- fotografiile sunt convertite în WebP (max. 1800px) pentru încărcare mult mai rapidă;
-- slide-ul următor este preîncărcat înainte de schimbare;
-- se așteaptă încărcarea fotografiilor slide-ului curent înainte de tranziție;
-- gruparea și animația rămân cele existente.
+Fotografiile au fost ROTITE FIZIC, nu prin CSS/JavaScript:
+- 1998-2.webp → dreapta 90°
+- 1998-3.webp → dreapta 90°
+- 1999-1.webp → dreapta 90°
 
-Controale:
-- ▶/❚❚ = Play/Pauză general pentru album și muzică;
-- 🔇 inițial: prima apăsare PORNEȘTE muzica;
-- apoi 🔇/🔊 face doar mute/unmute.
+Fișierele sunt salvate deja în orientarea corectă.

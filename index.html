@@ -47,6 +47,16 @@
 <h2>La mulți ani, Cătălin!</h2>
 <p>50 de ani de povești.<br>Și încă multe de trăit.</p>
 </section>
+
+<section id="ending" class="ending hidden" aria-label="Final aniversar">
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+  <div class="end-card">
+    <div class="small">Pentru Cătălin</div>
+    <h1>La Mulți Ani!</h1>
+    <p>🥂 Pentru încă multe amintiri frumoase!</p>
+    <button id="replay" class="replay" aria-label="Reia albumul">▶ Reia albumul</button>
+  </div>
+</section>
 </main>
 
 \n<script>const ALBUM_DATA = [{"year": 1976, "part": 1, "parts": 1, "photos": ["photos/1976/1976-1.webp", "photos/1976/1976-3.webp"]}, {"year": 1977, "part": 1, "parts": 1, "photos": ["photos/1977/1977-1.webp", "photos/1977/1977-2.webp", "photos/1977/1977-3.webp"]}, {"year": 1978, "part": 1, "parts": 1, "photos": ["photos/1978/1978-1.webp", "photos/1978/1978-2.webp"]}, {"year": 1985, "part": 1, "parts": 1, "photos": ["photos/1985/1985-1.webp"]}, {"year": 1986, "part": 1, "parts": 1, "photos": ["photos/1986/1986-1.webp", "photos/1986/1986-2.webp"]}, {"year": 1988, "part": 1, "parts": 1, "photos": ["photos/1988/1988-1.webp"]}, {"year": 1989, "part": 1, "parts": 1, "photos": ["photos/1989/1989-1.webp", "photos/1989/1989-2.webp"]}, {"year": 1990, "part": 1, "parts": 1, "photos": ["photos/1990/1990-1.webp"]}, {"year": 1991, "part": 1, "parts": 1, "photos": ["photos/1991/1991-1.webp", "photos/1991/1991-2.webp"]}, {"year": 1994, "part": 1, "parts": 1, "photos": ["photos/1994/1994-1.webp", "photos/1994/1994-2.webp"]}, {"year": 1995, "part": 1, "parts": 1, "photos": ["photos/1995/1995-1.webp", "photos/1995/1995-2.webp"]}, {"year": 1996, "part": 1, "parts": 1, "photos": ["photos/1996/1996-1.webp"]}, {"year": 1998, "part": 1, "parts": 1, "photos": ["photos/1998/1998-1.webp", "photos/1998/1998-2.webp", "photos/1998/1998-3.webp"]}, {"year": 1999, "part": 1, "parts": 1, "photos": ["photos/1999/1999-1.webp"]}, {"year": 2001, "part": 1, "parts": 1, "photos": ["photos/2001/2001-1.webp"]}, {"year": 2002, "part": 1, "parts": 1, "photos": ["photos/2002/2002-1.webp"]}, {"year": 2007, "part": 1, "parts": 1, "photos": ["photos/2007/2007-1.webp"]}, {"year": 2010, "part": 1, "parts": 1, "photos": ["photos/2010/2010-1.webp"]}, {"year": 2011, "part": 1, "parts": 1, "photos": ["photos/2011/2011-1.webp", "photos/2011/2011-2.webp"]}, {"year": 2012, "part": 1, "parts": 1, "photos": ["photos/2012/2012-1.webp", "photos/2012/2012-2.webp"]}, {"year": 2013, "part": 1, "parts": 1, "photos": ["photos/2013/2013-1.webp"]}, {"year": 2014, "part": 1, "parts": 1, "photos": ["photos/2014/2014-1.webp", "photos/2014/2014-2.webp", "photos/2014/2014-3.webp"]}, {"year": 2015, "part": 1, "parts": 1, "photos": ["photos/2015/2015-1.webp", "photos/2015/2015-2.webp", "photos/2015/2015-3.webp"]}, {"year": 2016, "part": 1, "parts": 1, "photos": ["photos/2016/2016-1.webp"]}, {"year": 2017, "part": 1, "parts": 1, "photos": ["photos/2017/2017-1.webp", "photos/2017/2017-2.webp"]}, {"year": 2018, "part": 1, "parts": 2, "photos": ["photos/2018/2018-1.webp", "photos/2018/2018-2.webp", "photos/2018/2018-3.webp"]}, {"year": 2018, "part": 2, "parts": 2, "photos": ["photos/2018/2018-4.webp", "photos/2018/2018-5.webp"]}, {"year": 2019, "part": 1, "parts": 2, "photos": ["photos/2019/2019-1.webp", "photos/2019/2019-2.webp", "photos/2019/2019-3.webp"]}, {"year": 2019, "part": 2, "parts": 2, "photos": ["photos/2019/2019-4.webp", "photos/2019/2019-5.webp", "photos/2019/2019-6.webp"]}, {"year": 2020, "part": 1, "parts": 2, "photos": ["photos/2020/2020-1.webp", "photos/2020/2020-2.webp", "photos/2020/2020-3.webp"]}, {"year": 2020, "part": 2, "parts": 2, "photos": ["photos/2020/2020-4.webp"]}, {"year": 2021, "part": 1, "parts": 1, "photos": ["photos/2021/2021-1.webp", "photos/2021/2021-2.webp", "photos/2021/2021-3.webp"]}, {"year": 2022, "part": 1, "parts": 1, "photos": ["photos/2022/2022-1.webp", "photos/2022/2022-2.webp", "photos/2022/2022-3.webp"]}, {"year": 2023, "part": 1, "parts": 2, "photos": ["photos/2023/2023-1.webp", "photos/2023/2023-2.webp", "photos/2023/2023-3.webp"]}, {"year": 2023, "part": 2, "parts": 2, "photos": ["photos/2023/2023-4.webp"]}, {"year": 2024, "part": 1, "parts": 3, "photos": ["photos/2024/2024-1.webp", "photos/2024/2024-2.webp", "photos/2024/2024-3.webp"]}, {"year": 2024, "part": 2, "parts": 3, "photos": ["photos/2024/2024-4.webp", "photos/2024/2024-5.webp", "photos/2024/2024-6.webp"]}, {"year": 2024, "part": 3, "parts": 3, "photos": ["photos/2024/2024-7.webp"]}, {"year": 2025, "part": 1, "parts": 6, "photos": ["photos/2025/2025-1.webp", "photos/2025/2025-2.webp", "photos/2025/2025-3.webp"]}, {"year": 2025, "part": 2, "parts": 6, "photos": ["photos/2025/2025-4.webp", "photos/2025/2025-5.webp", "photos/2025/2025-6.webp"]}, {"year": 2025, "part": 3, "parts": 6, "photos": ["photos/2025/2025-7.webp", "photos/2025/2025-8.webp", "photos/2025/2025-9.webp"]}, {"year": 2025, "part": 4, "parts": 6, "photos": ["photos/2025/2025-10.webp", "photos/2025/2025-11.webp", "photos/2025/2025-12.webp"]}, {"year": 2025, "part": 5, "parts": 6, "photos": ["photos/2025/2025-13.webp", "photos/2025/2025-14.webp", "photos/2025/2025-15.webp"]}, {"year": 2025, "part": 6, "parts": 6, "photos": ["photos/2025/2025-16.webp"]}, {"year": 2026, "part": 1, "parts": 3, "photos": ["photos/2026/2026-1.webp", "photos/2026/2026-2.webp", "photos/2026/2026-3.webp"]}, {"year": 2026, "part": 2, "parts": 3, "photos": ["photos/2026/2026-4.webp", "photos/2026/2026-5.webp", "photos/2026/2026-6.webp"]}, {"year": 2026, "part": 3, "parts": 3, "photos": ["photos/2026/2026-7.webp", "photos/2026/2026-8.webp", "photos/2026/2026-9.webp"]}];</script>
@@ -58,6 +68,7 @@ const yearEl = document.getElementById('year');
 const captionEl = document.getElementById('caption');
 const partEl = document.getElementById('part');
 const playBtn = document.getElementById('play');
+const ending = document.getElementById('ending');
 
 const captions = [
 [1976,1989,"Primii ani"],
@@ -140,23 +151,72 @@ function updatePause(){
 
 function schedule(){
  clearTimeout(timer);
- if(!paused) timer=setTimeout(async ()=>{
+ if(paused) return;
+ timer=setTimeout(async ()=>{
+   if(index >= slides.length-1){
+     showEnding();
+     return;
+   }
    await go(index+1,"next");
    schedule();
  },1900);
 }
 
+function showEnding(){
+  paused=true;
+  clearTimeout(timer);
+  stage.classList.add('hidden');
+  document.getElementById('prev').classList.add('hidden');
+  document.getElementById('next').classList.add('hidden');
+  ending.classList.remove('hidden');
+  if(musicOn) audio.pause();
+  startFireworks();
+  updatePause();
+}
+function hideEnding(){
+  ending.classList.add('hidden');
+  stage.classList.remove('hidden');
+  document.getElementById('prev').classList.remove('hidden');
+  document.getElementById('next').classList.remove('hidden');
+  fwRunning=false;
+  cancelAnimationFrame(fwRAF);
+}
+
 document.getElementById('prev').onclick=async ()=>{
+  if(!ending.classList.contains('hidden')) hideEnding();
   clearTimeout(timer);
   await go(index-1,"prev");
   paused=true; updatePause();
 };
 document.getElementById('next').onclick=async ()=>{
+  if(!ending.classList.contains('hidden')) hideEnding();
   clearTimeout(timer);
   await go(index+1,"next");
   paused=true; updatePause();
 };
+document.getElementById('replay').onclick=async ()=>{
+  hideEnding();
+  index=0;
+  paused=false;
+  updatePause();
+  await render("next");
+  syncMusicToSlide();
+  if(musicOn && !muted) audio.play().catch(()=>{});
+  schedule();
+};
+
 playBtn.onclick=async ()=>{
+  if(!ending.classList.contains('hidden')){
+    hideEnding();
+    index=0;
+    paused=false;
+    updatePause();
+    await render("next");
+    syncMusicToSlide();
+    if(musicOn && !muted) audio.play().catch(()=>{});
+    schedule();
+    return;
+  }
   if(paused){
     paused=false;
     updatePause();
@@ -176,6 +236,7 @@ stage.addEventListener('touchend',e=>{
  if(touchStartY===null)return;
  const dy=e.changedTouches[0].clientY-touchStartY;
  if(Math.abs(dy)>35){
+   if(!ending.classList.contains('hidden')) hideEnding();
    go(index+(dy<0?1:-1),dy<0?"next":"prev");
    paused=true;updatePause();
  }
@@ -272,6 +333,56 @@ audio.addEventListener("ended",()=>{
   audio.play().catch(()=>{});
 });
 
+
+const fireworksCanvas = document.getElementById("fireworks");
+const fw = fireworksCanvas.getContext("2d");
+let fwRAF = 0, fwParticles = [], fwRunning = false;
+
+function resizeFireworks() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  fireworksCanvas.width = innerWidth * dpr;
+  fireworksCanvas.height = innerHeight * dpr;
+  fireworksCanvas.style.width = innerWidth + "px";
+  fireworksCanvas.style.height = innerHeight + "px";
+  fw.setTransform(dpr,0,0,dpr,0,0);
+}
+window.addEventListener("resize", resizeFireworks);
+
+function burst(x,y) {
+  const n = 70 + Math.floor(Math.random()*35);
+  for(let i=0;i<n;i++){
+    const a=Math.random()*Math.PI*2, s=1.5+Math.random()*5;
+    fwParticles.push({
+      x,y,vx:Math.cos(a)*s,vy:Math.sin(a)*s,
+      life:1,decay:.012+Math.random()*.012,
+      size:1+Math.random()*2.2
+    });
+  }
+}
+function fireworkLoop(t) {
+  if(!fwRunning) return;
+  fw.clearRect(0,0,innerWidth,innerHeight);
+  if(Math.random()<.055){
+    burst(innerWidth*(.15+Math.random()*.7), innerHeight*(.16+Math.random()*.45));
+  }
+  fwParticles=fwParticles.filter(p=>p.life>0);
+  for(const p of fwParticles){
+    p.x+=p.vx; p.y+=p.vy; p.vy+=.045; p.vx*=.992; p.life-=p.decay;
+    fw.globalAlpha=Math.max(0,p.life);
+    fw.beginPath(); fw.arc(p.x,p.y,p.size,0,Math.PI*2); fw.fillStyle="rgba(255,255,255,.95)"; fw.fill();
+  }
+  fw.globalAlpha=1;
+  fwRAF=requestAnimationFrame(fireworkLoop);
+}
+function startFireworks(){
+  cancelAnimationFrame(fwRAF);
+  resizeFireworks();
+  fwParticles=[];
+  fwRunning=true;
+  burst(innerWidth*.32,innerHeight*.3);
+  burst(innerWidth*.68,innerHeight*.25);
+  fwRAF=requestAnimationFrame(fireworkLoop);
+}
 </script>
 </body>
 </html>
