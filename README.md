@@ -1,9 +1,12 @@
-V21 — Cătălin Premium Family Album
+V22 — Cătălin Premium Family Album
+
+Optimizat pentru mobil:
+- fotografiile sunt convertite în WebP (max. 1800px) pentru încărcare mult mai rapidă;
+- slide-ul următor este preîncărcat înainte de schimbare;
+- se așteaptă încărcarea fotografiilor slide-ului curent înainte de tranziție;
+- gruparea și animația rămân cele existente.
 
 Controale:
-1. Butonul general ▶/❚❚ controlează albumul: fotografii + redarea muzicii deja pornite.
-2. Butonul 🔇/🔊 este DOAR pentru muzică:
-   - la prima apăsare pornește muzica și o face audibilă;
-   - apoi alternează mute/unmute;
-   - nu afectează fotografiile.
-Albumul pornește automat, iar muzica este inițial silențioasă.
+- ▶/❚❚ = Play/Pauză general pentru album și muzică;
+- 🔇 inițial: prima apăsare PORNEȘTE muzica;
+- apoi 🔇/🔊 face doar mute/unmute.

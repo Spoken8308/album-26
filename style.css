@@ -67,3 +67,6 @@ header{padding:18px 20px}.hero{padding-top:4vh}.intro{font-size:9px;line-height:
 @media(max-width:700px){.music-control{margin-top:8px}.music-info{min-width:170px}#trackName{font-size:12px}}
 
 .controls{display:flex;gap:8px;align-items:center}.mute{min-width:48px}@media(max-width:700px){.controls{gap:6px}.mute{min-width:44px}}
+
+/* V22: mobile-friendly controls and image rendering */
+.photo-card img{content-visibility:auto;-webkit-user-select:none;user-select:none}
